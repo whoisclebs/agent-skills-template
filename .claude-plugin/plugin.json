@@ -1,0 +1,8 @@
+{
+  "name": "my-project",
+  "version": "0.0.0",
+  "description": "Describe your skills in one sentence.",
+  "author": { "name": "whoisclebs", "url": "https://github.com/whoisclebs" },
+  "repository": "https://github.com/whoisclebs/agent-skills-template",
+  "license": "MIT"
+}

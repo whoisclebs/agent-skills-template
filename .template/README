@@ -1,0 +1,39 @@
+# my-project
+
+**Say in one sentence what the project does and who it is for.**
+
+[![CI](https://github.com/whoisclebs/agent-skills-template/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/whoisclebs/agent-skills-template/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2256A5)](LICENSE)
+
+<!-- Show it working here: a short example, an image or a recording. -->
+
+## Why
+
+<!-- The problem it solves, and how it differs from what people use today. -->
+
+## Install
+
+```sh
+claude plugin marketplace add whoisclebs/agent-skills-template
+claude plugin install my-project@my-project
+```
+
+Or pick one skill, for any supported agent:
+
+```sh
+npx skills add whoisclebs/agent-skills-template
+```
+
+## Use
+
+Ask your agent:
+
+> Draft the release notes of this repository.
+
+## Contributing
+
+Start with a [good first issue](https://github.com/whoisclebs/agent-skills-template/contribute) and the [contribution guide](CONTRIBUTING.md). Questions are welcome in [Discussions](https://github.com/whoisclebs/agent-skills-template/discussions).
+
+## License
+
+[MIT](LICENSE)

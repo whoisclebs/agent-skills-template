@@ -1,0 +1,12 @@
+{
+  "name": "my-project",
+  "owner": { "name": "whoisclebs" },
+  "metadata": { "description": "Describe your skills in one sentence." },
+  "plugins": [
+    {
+      "name": "my-project",
+      "source": "./",
+      "description": "Describe your skills in one sentence."
+    }
+  ]
+}
